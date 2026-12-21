@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Propelling Success Global helps designers shape a career with clarity and purpose.">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Propelling Success Global — Design a career with clarity</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18342f;
+      --muted: #52635c;
+      --paper: #f6f2e9;
+      --white: #fffdf8;
+      --green: #245c4a;
+      --lime: #dce8a8;
+      --line: #d8ded2;
+      --serif: Georgia, "Times New Roman", serif;
+      font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 25px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-size: .84rem; font-weight: 750; letter-spacing: .04em; line-height: 1.25; }
+    .brand-mark { display: grid; width: 38px; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--green); color: white; font-family: var(--serif); font-size: 1.3rem; }
+    nav { display: flex; align-items: center; gap: 28px; font-size: .9rem; }
+    nav a { text-decoration: none; }
+    nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .nav-cta { padding: 10px 16px; border: 1px solid var(--ink); border-radius: 999px; }
+    .hero { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: clamp(36px, 7vw, 90px); padding-block: clamp(58px, 10vw, 125px); }
+    .eyebrow { margin: 0 0 18px; color: var(--green); font-size: .75rem; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.035em; }
+    h1 { max-width: 700px; margin-bottom: 24px; font-size: clamp(3.2rem, 7.3vw, 6.6rem); line-height: .99; }
+    h1 em { color: var(--green); font-weight: 400; }
+    .hero-copy { max-width: 540px; color: var(--muted); font-size: 1.08rem; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 30px; }
+    .button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; padding: 12px 21px; border: 1px solid var(--green); border-radius: 999px; background: var(--green); color: white; font-weight: 650; text-decoration: none; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); background: #194838; }
+    .text-link { font-size: .92rem; font-weight: 650; text-decoration: none; }
+    .art { position: relative; display: grid; min-height: 410px; place-items: center; overflow: hidden; border-radius: 48% 48% 12px 12px; background: #dce4d5; }
+    .sun { position: absolute; top: 12%; right: 12%; width: 84px; aspect-ratio: 1; border-radius: 50%; background: #edc478; }
+    .orbit { position: absolute; width: 76%; aspect-ratio: 1; border: 1px solid rgba(24,52,47,.2); border-radius: 50%; transform: rotate(-24deg) scaleY(.65); }
+    .leaf { position: absolute; width: 36%; height: 55%; border-radius: 100% 0 100% 0; background: #66836b; transform: rotate(28deg) translate(-9%, 4%); }
+    .leaf:after { position: absolute; top: 9%; left: 49%; width: 1px; height: 83%; background: rgba(255,255,255,.55); content: ""; transform: rotate(-13deg); }
+    .leaf-back { width: 30%; height: 44%; background: #9eaf82; transform: rotate(68deg) translate(15%, -18%); }
+    .art-label { position: absolute; right: 7%; bottom: 8%; max-width: 180px; padding: 13px 16px; border: 1px solid rgba(24,52,47,.13); border-radius: 12px; background: rgba(255,253,248,.88); font-family: var(--serif); font-size: 1.03rem; }
+    .band { border-block: 1px solid var(--line); background: rgba(255,253,248,.55); }
+    .band-inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding-block: 27px; }
+    .principle { display: flex; align-items: center; gap: 13px; font-size: .93rem; font-weight: 650; }
+    .number { display: grid; width: 30px; aspect-ratio: 1; flex: none; place-items: center; border-radius: 50%; background: var(--lime); font-family: var(--serif); }
+    section.content { padding-block: clamp(72px, 10vw, 118px); }
+    .section-heading { max-width: 680px; margin-bottom: 46px; }
+    h2 { margin-bottom: 17px; font-size: clamp(2.5rem, 5vw, 4.3rem); line-height: 1.05; }
+    .section-heading > p:last-child { color: var(--muted); font-size: 1.04rem; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { min-height: 225px; padding: 27px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); }
+    .card-index { display: block; margin-bottom: 34px; color: var(--green); font-family: var(--serif); font-size: 1.3rem; }
+    h3 { margin-bottom: 9px; font-family: var(--serif); font-size: 1.35rem; font-weight: 400; }
+    .card p { margin-bottom: 0; color: var(--muted); font-size: .94rem; }
+    .webinar { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 30px; padding: clamp(30px, 6vw, 68px); border-radius: 18px; background: var(--green); color: white; }
+    .webinar .eyebrow { color: var(--lime); }
+    .webinar h2 { max-width: 650px; margin-bottom: 13px; }
+    .webinar-copy { max-width: 630px; margin-bottom: 0; color: rgba(255,255,255,.78); }
+    .webinar-status { min-width: 200px; padding: 17px 20px; border: 1px solid rgba(255,255,255,.35); border-radius: 12px; color: white; font-size: .9rem; font-weight: 650; text-align: center; }
+    .about { display: grid; grid-template-columns: .7fr 1.3fr; gap: 60px; align-items: start; }
+    .about-note { padding: 25px; border-left: 2px solid var(--green); color: var(--muted); font-family: var(--serif); font-size: 1.3rem; }
+    footer { border-top: 1px solid var(--line); padding-block: 27px; color: var(--muted); font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+    :focus-visible { outline: 3px solid #a47722; outline-offset: 4px; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, 580px); }
+      .topbar { align-items: flex-start; }
+      nav { gap: 14px; }
+      nav a:not(.nav-cta) { display: none; }
+      .hero { grid-template-columns: 1fr; padding-top: 55px; }
+      .art { min-height: 330px; }
+      .band-inner { grid-template-columns: 1fr; gap: 15px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: 0; }
+      .card-index { margin-bottom: 22px; }
+      .webinar { grid-template-columns: 1fr; }
+      .webinar-status { justify-self: start; }
+      .about { grid-template-columns: 1fr; gap: 8px; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="Propelling Success Global home">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span>PROPELLING<br>SUCCESS GLOBAL</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#approach">Our approach</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#webinar">Free webinar</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">A more intentional design career</p>
+        <h1>Design a career with <em>clarity &amp; purpose.</em></h1>
+        <p class="hero-copy">Your next chapter in design can feel more like you. Find direction, build confidence, and move toward work that reflects what matters to you.</p>
+        <div class="actions">
+          <a class="button" href="#webinar">Join the free webinar <span aria-hidden="true">&nbsp;↗</span></a>
+          <a class="text-link" href="#approach">Explore the approach ↓</a>
+        </div>
+      </div>
+      <div class="art" role="img" aria-label="Abstract illustration of a growing leaf beneath a warm sun">
+        <span class="sun" aria-hidden="true"></span>
+        <span class="orbit" aria-hidden="true"></span>
+        <span class="leaf leaf-back" aria-hidden="true"></span>
+        <span class="leaf" aria-hidden="true"></span>
+        <span class="art-label">Make room for what’s next.</span>
+      </div>
+    </div>
+
+    <div class="band" aria-label="Coaching principles">
+      <div class="wrap band-inner">
+        <div class="principle"><span class="number">1</span> Get clear on what matters</div>
+        <div class="principle"><span class="number">2</span> Recognize your strengths</div>
+        <div class="principle"><span class="number">3</span> Take your next step with purpose</div>
+      </div>
+    </div>
+
+    <section class="wrap content" id="approach">
+      <div class="section-heading">
+        <p class="eyebrow">A thoughtful way forward</p>
+        <h2>Make your next move a meaningful one.</h2>
+        <p>Career change doesn’t have to mean starting from scratch. Create a direction that builds on who you are and where you want to go.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card-index">01</span>
+          <h3>Find your direction</h3>
+          <p>Sort through the noise and identify the kind of design work and working life you want to pursue.</p>
+        </article>
+        <article class="card">
+          <span class="card-index">02</span>
+          <h3>Own your strengths</h3>
+          <p>Recognize the skills and experience you already bring, and learn to communicate your value clearly.</p>
+        </article>
+        <article class="card">
+          <span class="card-index">03</span>
+          <h3>Move with intention</h3>
+          <p>Turn your ideas into practical next steps, at a pace that supports lasting progress.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="webinar" aria-labelledby="webinar-title">
+      <div class="webinar">
+        <div>
+          <p class="eyebrow">A free webinar from Propelling Success Global</p>
+          <h2 id="webinar-title">Ready to bring more clarity to your design career?</h2>
+          <p class="webinar-copy">We’re preparing a free session to help you explore what a purposeful next chapter could look like. Registration details will be shared here soon.</p>
+        </div>
+        <div class="webinar-status" aria-label="Registration status">Registration opening soon</div>
+      </div>
+    </section>
+
+    <section class="wrap content about" id="about">
+      <div>
+        <p class="eyebrow">Propelling Success Global</p>
+        <h2>Design a path that feels like yours.</h2>
+      </div>
+      <div>
+        <p class="about-note">Career clarity starts with understanding what you want—not with having every answer today.</p>
+        <p>Propelling Success Global is focused on helping design professionals approach their careers with greater clarity and purpose. This is a space to reflect, recognize your strengths, and choose a next step that fits your ambitions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Propelling Success Global</span>
+      <span>Design a career with clarity &amp; purpose.</span>
+    </div>
+  </footer>
+</body>
+</html>
